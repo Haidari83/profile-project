@@ -1,0 +1,36 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: black;
+}
+img{
+  width: 100%;
+  border-radius: 1500px;
+  -webkit-border-radius: 1500px;
+  -moz-border-radius: 1500px;
+  -ms-border-radius: 1500px;
+  -o-border-radius: 1500px;
+}
+
+.container{
+  padding: 20px;
+  max-width: 500px;
+  width: 100%;
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+  margin: 100px auto;
+  overflow: hidden;
+  background-color: brown;
+}
+h2{
+  color: white;
+  text-align: center;
+  margin-bottom: 20px;
+}
